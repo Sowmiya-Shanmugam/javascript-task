@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Count the number of even and odd numbers from a series of numbers.
+
+  let even = 0;
+  let odd = 0;
+  
+  let count = parseInt(prompt("How many numbers?"));
+
+  for (let i = 0; i < count; i++) {
+    let num = parseInt(prompt("Enter number:"));
+    if (num % 2 === 0) {
+      even++;
+    } else {
+      odd++;
+    }
+  }
+
+  document.write("Even: " + even + "<br>");
+  document.write("Odd: " + odd);
+</script>
+
+
+
+</body>
+</html>

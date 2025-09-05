@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+    let salary = parseInt(prompt("Enter your salary:"));
+    let gender = prompt("Enter your gender (male/female):");
+
+    let bonus = 0;
+
+    if (gender === "male") {
+         document.write("Male Employee<br>");
+        bonus = salary * 5 / 100;
+       
+        document.write("Salary: ₹" + salary + "<br>");
+        document.write("Bonus (5%): ₹" + bonus + "<br>");
+        document.write("Total salary: ₹" + (salary + bonus));
+    } 
+    else if (gender === "female") {
+        document.write("Female Employee<br>");
+        bonus = salary * 10 / 100;
+        
+        document.write("Salary: ₹" + salary+ "<br>");
+        document.write("Bonus (10%): ₹" + bonus+ "<br>");
+        document.write("Total salary: ₹" + (salary + bonus));
+    } 
+    else {
+        document.write("Invalid gender entered. Please enter 'male' or 'female'.");
+    }
+</script>
+
+       
+</body>
+</html>

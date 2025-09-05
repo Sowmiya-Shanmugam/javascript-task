@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let choice = parseInt(prompt("Enter 1 to check job eligibility"));
+
+    switch(choice) {
+        case 1:
+            let aptitude = parseInt(prompt("Enter Aptitude Marks:"));
+            let gd = parseInt(prompt("Enter GD Marks:"));
+            let technical = parseInt(prompt("Enter Technical Marks:"));
+            let hr = parseInt(prompt("Enter HR Marks:"));
+           let score=0;
+              score = aptitude+gd+technical+hr;
+              document.write("your score is:"+score+"<br>")
+            //if (aptitude >=80 && gd >=95 && technical >= 80 && hr >= 90) {
+              // document.write("You are Eligible for the Job!"+"<br>");
+            //}
+             if(score<=345 && score<=370){
+                document.write("your salary is 20000");
+            }else if(score<=370 && score<=390){
+                document.write("your salary is 30000");
+            }else if(score<=390 && score<=400){
+                document.write("your salary is 35000");
+            }else{
+                document.write("no salary for you..")
+            }
+            break;
+
+        default:
+            document.write("Invalid Choice");
+    }
+</script>
+
+</body>
+</html>

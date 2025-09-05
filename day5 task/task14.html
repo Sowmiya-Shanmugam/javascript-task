@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+   /* A shop will give discount of 10 % if the cost of purchased quantity
+ is more than 1000. Ask user for quantity.Judge and print total cost for user.*/
+
+    let price = parseFloat(prompt("Enter price per item:"));
+    let quantity = parseInt(prompt("Enter quantity:"));
+    
+    let total = price * quantity;
+    let finalAmount;
+
+    if (total > 1000) {
+        let discount = total * 10 / 100;
+        finalAmount = total - discount;
+        document.write("Total before discount: ₹" + total.toFixed(2) + "<br>");
+        document.write("Discount (10%): ₹" + discount.toFixed(2) + "<br>");
+        document.write("Final amount to pay: ₹" + finalAmount.toFixed(2) + "<br>");
+    } else {
+        document.write("Total amount to pay (no discount): ₹" + total.toFixed(2) + "<br>");
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Price, Quantity => gst 12% => Show how much have to pay
+        
+    let price = parseFloat(prompt("Enter price per item:"));
+    let quantity = parseInt(prompt("Enter quantity:"));
+    
+    let total = price * quantity;
+    let gstAmount = total * 12 / 100;
+    let finalAmount = total + gstAmount;
+
+    document.write("Price per item: ₹" + price.toFixed(2) + "<br>");
+    document.write("Quantity: " + quantity + "<br>");
+    document.write("Total without GST: ₹" + total.toFixed(2) + "<br>");
+    document.write("GST (12%): ₹" + gstAmount.toFixed(2) + "<br>");
+    document.write("Final Amount to pay: ₹" + finalAmount.toFixed(2) + "<br>");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <style>
+        input {
+            width: 200px;
+            height: 40px;
+            font-size: 20px;
+            text-align: right;
+           background-color: skyblue;
+           border: 2px double blue;
+        }
+        button {
+            width: 45px;
+            height: 45px;
+            font-size: 18px;
+            margin: 2px;
+            background-color: peru;
+        }
+        .card{
+            margin-top: 80px;
+            padding-top: 100px;
+            margin-left: 500px;
+            outline:2px dotted orange;
+            background-color: orange;
+            width: 300px;
+            padding-bottom: 50px;
+            padding-left: 80px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card">
+    <input type="text" id="result" readonly><br><br>
+    
+        
+    <button onclick="cal('7')">7</button>
+    <button onclick="cal('8')">8</button>
+    <button onclick="cal('9')">9</button>
+    <button onclick="cal('+')">+</button><br>
+
+    <button onclick="cal('4')">4</button>
+    <button onclick="cal('5')">5</button>
+    <button onclick="cal('6')">6</button>
+    <button onclick="cal('-')">-</button><br>
+
+    <button onclick="cal('1')">1</button>
+    <button onclick="cal('2')">2</button>
+    <button onclick="cal('3')">3</button>
+    <button onclick="cal('')"> * </button><br>
+
+    <button onclick="cal('0')">0</button>
+    <button onclick="cal('.')">.</button>
+    <button onclick="calculate()">=</button>
+    <button onclick="cal('/')">/</button><br><br>
+
+    <button onclick="clearResult()">C</button>
+</div>
+    <script>
+        function cal(value) {
+            document.getElementById('result').value += value;
+        }
+
+        function clearResult() {
+            document.getElementById('result').value = '';
+        }
+
+        function calculate() {
+            let expression = document.getElementById('result').value;
+            let result = eval(expression);
+            document.getElementById('result').value = result;
+        }
+    </script>
+
+</body>
+</html>

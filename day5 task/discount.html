@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Price, Quantity ➜ Discount 5%
+    let price = parseFloat(prompt("Enter price per item:"));
+    let quantity = parseInt(prompt("Enter quantity:"));
+
+    let total = price * quantity;
+    let discountAmount = total * 5 / 100;
+    let finalAmount = total - discountAmount;
+
+    document.write("Price per item: ₹" + price.toFixed(2) + "<br>");
+    document.write("Quantity: " + quantity + "<br>");
+    document.write("Total before Discount: ₹" + total.toFixed(2) + "<br>");
+    document.write("Discount (5%): ₹" + discountAmount.toFixed(2) + "<br>");
+    document.write("Final Amount to pay: ₹" + finalAmount.toFixed(2) + "<br>");
+</script>
+
+</body>
+</html>

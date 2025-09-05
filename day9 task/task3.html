@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//Program to find the number and sum of all integers between 100 and 200, which are divisible by 9.
+  let sum = 0;
+
+  document.write("Numbers between 100 and 200 divisible by 9:<br>");
+
+  for (let i = 100; i <= 200; i++) {
+    if (i % 9 === 0) {
+      document.write(i + "<br>");
+      sum = sum+i;
+    }
+  }
+
+  document.write("Sum of these numbers: " + sum);
+</script>
+
+</body>
+</html>

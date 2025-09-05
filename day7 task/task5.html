@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let year = parseInt(prompt("Enter year (1 to 3):"));
+    let semester = parseInt(prompt("Enter semester (1 or 2):"));
+
+    let option = year * 10 + semester; // Example: year=1, sem=2 ➜ 12
+
+    switch(option) {
+        case 11:
+            document.write("<b>1st Year - Semester 1 Subjects:</b><br>");
+            document.write("1. English<br>");
+            document.write("2. Maths<br>");
+            document.write("3. Physics<br>");
+            document.write("4. Chemistry<br>");
+            document.write("5. C Programming<br>");
+            break;
+
+        case 12:
+            document.write("<b>1st Year - Semester 2 Subjects:</b><br>");
+            document.write("1. English-II<br>");
+            document.write("2. Maths-II<br>");
+            document.write("3. Physics-II<br>");
+            document.write("4. Chemistry-II<br>");
+            document.write("5. Python<br>");
+            break;
+
+        case 21:
+            document.write("<b>2nd Year - Semester 1 Subjects:</b><br>");
+            document.write("1. Data Structures<br>");
+            document.write("2. OOP<br>");
+            document.write("3. DBMS<br>");
+            document.write("4. Discrete Maths<br>");
+            document.write("5. Digital Logic<br>");
+            break;
+
+        case 22:
+            document.write("<b>2nd Year - Semester 2 Subjects:</b><br>");
+            document.write("1. Algorithms<br>");
+            document.write("2. Java<br>");
+            document.write("3. Operating Systems<br>");
+            document.write("4. Networks<br>");
+            document.write("5. Web Technology<br>");
+            break;
+
+        case 31:
+            document.write("<b>3rd Year - Semester 1 Subjects:</b><br>");
+            document.write("1. Software Engineering<br>");
+            document.write("2. AI<br>");
+            document.write("3. Machine Learning<br>");
+            document.write("4. Cloud Computing<br>");
+            document.write("5. Data Mining<br>");
+            break;
+
+        case 32:
+            document.write("<b>3rd Year - Semester 2 Subjects:</b><br>");
+            document.write("1. Compiler Design<br>");
+            document.write("2. IoT<br>");
+            document.write("3. Mobile Computing<br>");
+            document.write("4. Cyber Security<br>");
+            document.write("5. Big Data<br>");
+            break;
+
+        default:
+            document.write("Invalid year or semester entered.");
+    }
+</script>
+
+</body>
+</html>

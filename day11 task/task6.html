@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       //neon number   
+                    // Example 1: 9
+                    //Square of 9 = 81
+                    // Sum of digits = 8 + 1 = 9
+                    // So 9 is a Neon Number
+
+  let num = parseInt(prompt("Enter a number:"));
+  let square = num * num;
+  let sum = 0;
+
+  while (square > 0) {
+    let digit = square % 10;
+    sum =sum+ digit;
+    square = parseInt(square / 10);
+  }
+
+  if (sum === num) {
+    document.write(num + " is a Neon Number");
+  } else {
+    document.write(num + " is NOT a Neon Number");
+  }
+</script>
+
+</body>
+</html>

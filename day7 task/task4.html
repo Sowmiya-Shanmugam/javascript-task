@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let choice = parseInt(prompt("1-Username 2-Email 3-Both"));
+
+    switch(choice) {
+        case 1:
+            let username = prompt("Enter Username:");
+            document.write("Username: " + username);
+            break;
+
+        case 2:
+            let email = prompt("Enter Email:");
+            document.write("Email: " + email);
+            break;
+
+        case 3:
+            let user = prompt("Enter Username:");
+            let mail = prompt("Enter Email:");
+            document.write("Username: " + user + "<br>");
+            document.write("Email: " + mail);
+            break;
+
+        default:
+            document.write("Invalid choice");
+    }
+</script>
+
+</body>
+</html>

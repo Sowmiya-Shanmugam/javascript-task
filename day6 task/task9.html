@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <script>
+   
+    let tamil = parseInt(prompt("Enter Tamil mark:"));
+    let english = parseInt(prompt("Enter English mark:"));
+    let maths = parseInt(prompt("Enter Maths mark:"));
+    let science = parseInt(prompt("Enter Science mark:"));
+    let social = parseInt(prompt("Enter Social mark:"));
+
+ 
+    let total = tamil + english + maths + science + social;
+
+   
+    document.write("Total Marks: " + total + "<br>");
+
+    if (total >= 450 && total <= 500) {
+        document.write("Grade: A Grade");
+    } 
+    else if (total >= 400 && total < 450) {
+        document.write("Grade: B Grade");
+    } 
+    else if (total >= 350 && total < 400) {
+        document.write("Grade: C Grade");
+    } 
+    else if (total >= 300 && total < 350) {
+        document.write("Grade: D Grade");
+    } 
+    else if (total >= 250 && total < 300) {
+        document.write("Grade: E Grade");
+    } 
+    else {
+        document.write("Result: Fail");
+    }
+</script>
+
+    
+</body>
+</html>

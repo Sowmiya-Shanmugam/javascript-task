@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+function addition(a, b) {
+    return a + b;
+}
+
+
+function subtraction(a, b) {
+    return a - b;
+}
+
+
+function multiply(x, y) {
+    return x * y;
+}
+
+
+function divide(x, y) {
+    if (y !== 0) {
+        return x / y;
+    } else {
+        return "Cannot divide by zero";
+    }
+}
+
+
+let addResult = addition(10, 5);       
+let subResult = subtraction(10, 5); 
+    
+
+console.log("Addition Result: " + addResult);
+console.log("Subtraction Result: " + subResult);
+
+let mulResult = multiply(addResult, subResult);   
+let divResult = divide(addResult, subResult);   
+
+console.log("Multiplication Result: " + mulResult);
+console.log("Division Result: " + divResult);
+ </script> 
+</body>
+</html>

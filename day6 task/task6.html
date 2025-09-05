@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let income = parseFloat(prompt("Enter your income:"));
+
+    if (income <= 150000) {
+        document.write("Income: ₹" + income + "<br>");
+        document.write("No tax to pay.");
+    } 
+    else if (income > 150000 && income <= 300000) {
+        let tax = income * 10 / 100;
+        document.write("Income: ₹" + income + "<br>");
+        document.write("10% Tax applies.<br>");
+        document.write("Tax amount: ₹" + tax);
+    } 
+    else if (income > 300000 && income <= 500000) {
+        let tax = income * 20 / 100;
+        document.write("Income: ₹" + income + "<br>");
+        document.write("20% Tax applies.<br>");
+        document.write("Tax amount: ₹" + tax);
+    } 
+    else {
+        let tax = income * 30 / 100;
+        document.write("Income: ₹" + income + "<br>");
+        document.write("30% Tax applies.<br>");
+        document.write("Tax amount: ₹" + tax);
+    }
+</script>
+
+</body>
+</html>

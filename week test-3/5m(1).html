@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>switch</title>
+</head>
+<body>
+<script>
+    let num1 = parseFloat(prompt("Enter first number:"));
+    let num2 = parseFloat(prompt("Enter second number:"));
+    let choice = parseInt(prompt("Enter your choice:\n1 - Addition\n2 - Subtraction\n3 - Multiplication\n4 - Division"));
+
+    switch (choice) {
+      case 1:
+        alert("Addition: " + (num1 + num2));
+        break;
+
+      case 2:
+        alert("Subtraction: " + (num1 - num2));
+        break;
+
+      case 3:
+        alert("Multiplication: " + (num1 * num2));
+        break;
+
+      case 4:
+        if (num2 !== 0) {
+          alert("Division: " + (num1 / num2));
+        } else {
+          alert("Cannot divide by zero!");
+        }
+        break;
+
+      default:
+        alert("Invalid choice! Please enter 1, 2, 3, or 4.");
+    }
+  </script>
+   
+
+  
+
+ 
+</body>
+</html>

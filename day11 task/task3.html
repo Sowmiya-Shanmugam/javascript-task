@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //product of digits
+  let num = parseInt(prompt("Enter a number:"));
+  let temp = num;
+  let product = 1;
+
+  while (temp > 0) {
+    let digit = temp % 10;
+    product = product * digit;
+    temp = parseInt(temp / 10);  
+  }
+
+  document.write("Product of digits of " + num + " is: " + product);
+</script>
+
+</body>
+</html>

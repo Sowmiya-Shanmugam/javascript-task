@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let salary = parseFloat(prompt("Enter the employee salary:"));
+    let duty = prompt("Enter the employee duty:");
+
+    let bonus = 0;
+    let total = 0;
+
+    if (salary < 10000) {
+        bonus = salary * 2 / 100;
+        total = salary + bonus;
+        document.write("Employee duty: " + duty + "<br>");
+        document.write("Salary: ₹" + salary+ "<br>");
+        document.write("Bonus (2%): ₹" + bonus+ "<br>");
+        document.write("Total Salary to pay: ₹" + total);
+    } 
+    else if (salary == 10000) {
+        document.write("Employee duty: " + duty + "<br>");
+        document.write("Salary: ₹" + salary+ "<br>");
+        document.write("No bonus given (salary is exactly ₹10000)"+"<br>");
+        document.write("Total Salary to pay: ₹" + salary);
+    }
+    else {
+        document.write("Employee duty: " + duty + "<br>");
+        document.write("Salary: ₹" + salary+ "<br>");
+        document.write("No bonus given (salary above ₹10000)"+"<br>");
+        document.write("Total Salary to pay: ₹" + salary);
+    }
+</script>
+
+   
+
+</body>
+</html>
